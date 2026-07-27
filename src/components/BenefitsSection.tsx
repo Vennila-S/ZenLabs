@@ -74,12 +74,13 @@ export default function BenefitsSection() {
             </ul>
 
             <div className="glass-panel-strong rounded-[10px] overflow-hidden">
-              <div className="relative w-full aspect-[4/3]">
+              <div className="relative w-full aspect-[4/3] bg-black">
                 <Image
                   src={siteImages.benefitsOutcomes}
-                  alt="Engineering career outcomes — portfolio, deployments, and code review"
+                  alt="Career outcomes — portfolio, teamwork, and professional growth"
                   fill
-                  className="object-cover object-center"
+                  unoptimized
+                  className="object-contain object-center"
                   sizes="(max-width: 920px) 100vw, 460px"
                 />
               </div>

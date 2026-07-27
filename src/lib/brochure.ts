@@ -38,7 +38,7 @@ export const locationPhotos = [
 /** Site-specific visuals (not from brochure PDF). */
 export const siteImages = {
   logo: "/images/site/zenlabs-logo.png",
-  benefitsOutcomes: "/images/site/benefits-outcomes.png",
+  benefitsOutcomes: "/images/site/benefits-career-outcomes.png",
 } as const;
 
 export const brochureContact = {

@@ -16,14 +16,18 @@ export const VIDEO_PLAYBACK = {
   scrollScrubFactor: 0.78,
   /** Loop background clip when scrolled past the end */
   backgroundLoop: true,
-  /** Slightly smaller than full viewport (1 = native contain fit) */
-  backgroundDisplayScale: 0.92,
+  /** 0.55 = 50% zoom out + 10% tighter crop — hides low-res pixel artifacts */
+  backgroundDisplayScale: 0.3,
   /** 3D crystal field zoom range from scroll (0–1 progress) */
   crystalScrollZoom: 0.55,
   /** Intro clip final size (0.5 = 50% zoom out, subject fully visible) */
   introDisplayScale: 0.5,
   /** Intro opening zoom multiplier (animates down to 1×) */
   introZoomStartScale: 2.8,
-  /** Intro zoom-out animation length (ms) */
-  introZoomDurationMs: 2000,
+  /** Intro zoom-out animation length (ms) — kept in sync with playback rate */
+  introZoomDurationMs: 1400,
+  /** Intro splash playback speed (>1 = faster) */
+  introPlaybackRate: 1.4,
+  /** Crossfade length after intro video ends (ms) */
+  introExitDurationMs: 650,
 } as const;

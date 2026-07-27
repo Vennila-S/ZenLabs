@@ -22,7 +22,7 @@ const ScrollCrystalBackground = dynamic(
 
 type IntroPhase = "playing" | "exiting" | "done";
 
-const INTRO_EXIT_MS = 350;
+const INTRO_EXIT_MS = VIDEO_PLAYBACK.introExitDurationMs;
 
 function maxScrollHeight() {
   return Math.max(
@@ -54,10 +54,10 @@ export default function VideoExperience({ children }: { children: ReactNode }) {
   const finishIntro = useCallback(() => {
     if (introFinished.current) return;
     introFinished.current = true;
+    setContentReady(true);
     setIntroPhase("exiting");
     window.setTimeout(() => {
       setIntroPhase("done");
-      setContentReady(true);
     }, INTRO_EXIT_MS);
   }, []);
 
@@ -66,7 +66,7 @@ export default function VideoExperience({ children }: { children: ReactNode }) {
     if (!video) return;
 
     const startIntro = () => {
-      video.playbackRate = 1;
+      video.playbackRate = VIDEO_PLAYBACK.introPlaybackRate;
       video.currentTime = 0;
       video.play().catch(() => {});
     };
@@ -234,6 +234,7 @@ export default function VideoExperience({ children }: { children: ReactNode }) {
                 "--intro-display-scale": VIDEO_PLAYBACK.introDisplayScale,
                 "--intro-zoom-start": VIDEO_PLAYBACK.introZoomStartScale,
                 "--intro-zoom-duration": `${VIDEO_PLAYBACK.introZoomDurationMs}ms`,
+                "--intro-exit-duration": `${VIDEO_PLAYBACK.introExitDurationMs}ms`,
               } as React.CSSProperties
             }
           >
@@ -249,7 +250,14 @@ export default function VideoExperience({ children }: { children: ReactNode }) {
       )}
 
       <VideoSessionContext.Provider value={{ contentReady }}>
-        <div className={`site-content-layer${contentReady ? " is-ready" : ""}`}>
+        <div
+          className={`site-content-layer${contentReady ? " is-ready" : ""}`}
+          style={
+            {
+              "--intro-exit-duration": `${VIDEO_PLAYBACK.introExitDurationMs}ms`,
+            } as React.CSSProperties
+          }
+        >
           {children}
         </div>
       </VideoSessionContext.Provider>

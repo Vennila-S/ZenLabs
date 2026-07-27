@@ -1,0 +1,117 @@
+{
+  "pages": 7,
+  "images": [
+    {
+      "file": "/images/brochure/brochure-01-p1.3",
+      "page": 1,
+      "width": 615,
+      "height": 615,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-02-p1.3",
+      "page": 1,
+      "width": 1936,
+      "height": 1291,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-03-p2.3",
+      "page": 2,
+      "width": 410,
+      "height": 410,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-04-p2.3",
+      "page": 2,
+      "width": 507,
+      "height": 748,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-05-p3.3",
+      "page": 3,
+      "width": 410,
+      "height": 410,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-06-p3.2",
+      "page": 3,
+      "width": 360,
+      "height": 310,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-07-p4.2",
+      "page": 4,
+      "width": 435,
+      "height": 194,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-08-p4.2",
+      "page": 4,
+      "width": 435,
+      "height": 194,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-09-p4.2",
+      "page": 4,
+      "width": 435,
+      "height": 194,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-10-p4.2",
+      "page": 4,
+      "width": 435,
+      "height": 194,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-11-p4.3",
+      "page": 4,
+      "width": 410,
+      "height": 410,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-12-p5.3",
+      "page": 5,
+      "width": 308,
+      "height": 308,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-13-p6.3",
+      "page": 6,
+      "width": 410,
+      "height": 410,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-14-p6.2",
+      "page": 6,
+      "width": 1165,
+      "height": 847,
+      "kind": 2
+    },
+    {
+      "file": "/images/brochure/brochure-15-p7.3",
+      "page": 7,
+      "width": 512,
+      "height": 512,
+      "kind": 3
+    },
+    {
+      "file": "/images/brochure/brochure-16-p7.2",
+      "page": 7,
+      "width": 1536,
+      "height": 1025,
+      "kind": 2
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+FROM TUTORIAL HELL TO
+PRODUCTION CODE
+EMAIL 	WEBSITE
+TELEPHONE
+support@zenlabs.org.in 	www.zenlabs.org.in
++91 84383 60740
+A ZenDev Software Technologies Division
+Training | Internships
+Projects | Mentorship
+
+-- 1 of 7 --
+
+ABOUT US
+Zenlabs is industry-led
+engineering training built
+inside a real software
+company. No dummy
+projects. No recorded-video
+shortcuts. Just real code, real
+teams, and a real career
+outcome. We believe in
+“Learning to fish is a great
+way to guarantee a lifetime
+of dinners”
+Engineers Are Made By Shipping.
+Not By Watching.
+What We Believe:
+Engineers are made through practice, not lectures
+Code review is the most powerful learning tool ever invented
+Every student should deploy to production before they
+graduate
+Mentorship from practitioners beats teaching from
+academics
+
+-- 2 of 7 --
+
+WHY CHOOSE ZENLABS
+Typical Training 	Zenlabs
+Projects 	Dummy / Tutorial 	Live Production
+Feedback 	Automated Tests 	Senior Code Reviews
+Workflow 	Solo / Self-Paced 	Agile Team Sprints
+Cost 	High "Bootcamp" Markup 	Industry-Led Pricing
+Outcome 	A Certificate PDF 	A Deployed Portfolio
+The Difference Is In The Workflow
+Leave with a GitHub full of commits,
+live deployed URLs for interviews,
+and a performance-based
+recommendation from industry
+leads — not a document filed away.
+A Certificate Is a PDF.
+A Portfolio Is a Career.
+We're not a bootcamp charging a
+markup to teach syntax. We're an IT
+firm building our own talent pipeline
+— and inviting you to train inside it.
+Real GitHub repos, real PRs, real
+CI/CD, real environments.
+
+-- 3 of 7 --
+
+INSIDE RIGHT — OUR SERVICES
+Industry-led learning tracks for frontend, backend, full-stack,
+and mobile paths — mapped to the exact 2026 hiring stack,
+backed by real-time production internships and senior
+engineer mentorship.
+Track 01 — Modern Front-End
+Developer
+Stack: React.js · Next.js · Tailwind CSS ·
+TypeScript · Figma · GitHub
+Focus: UX & Performance
+Outcome: Pixel-perfect, production-
+grade UI
+Track 02 — Scalable Back-End
+Developer
+Stack: Node.js · PostgreSQL · MongoDB · AWS ·
+Docker · JWT
+Focus: Security, Speed, Multi-Tenancy
+Outcome: A real-time, production API
+engine
+Track 03 — Full-Stack Developer
+Stack: JS/TS · React/Next.js · Node/Express ·
+AWS · GitHub Actions · Jest
+Focus: Full-Stack Engineering + Deployment
+Outcome: A fully deployed, production-
+ready platform
+Track 04 — Mobile App Developer
+Stack: React Native · Flutter · Firebase · Expo ·
+Android Studio · Xcode
+Focus: Cross-Platform Development & UX
+Outcome: A published iOS and Android
+app
+Each track ends in a mentor-reviewed Capstone: a real system, deployed
+end-to-end.
+
+-- 4 of 7 --
+
+Build • Learn • Grow
+TRAINING INVESTMENT
+Choose your engineering path. All tracks include
+mentorship, production access, and a deployed portfolio.
+Front-End Track
+₹17,500
+Back-End Track
+₹17,500
+Mobile App Track
+₹17,500
+Full-Stack Track
+₹30,000
+INTERNSHIP INVESTMENT
+1 Month ₹5,000
+Get a real taste of production engineering.
+2 Months ₹9,000
+Go deeper into sprints, reviews, and deployments.
+3 Months ₹12,000
+The full build cycle — from first commit to shipped feature.
+All internship tracks include senior code review, Agile sprint exposure, and a verified
+portfolio outcome — plus guided AI tools usage and practical AI integration throughout
+the learning journey.
+Final Year Projects 	₹10,000 — 2 months
+
+-- 5 of 7 --
+
+BENEFITS
+What You Actually Walk Away With
+A verified GitHub portfolio of real, deployed work
+Direct code review experience from senior engineers
+Hands-on Agile sprint and CI/CD exposure
+An embedded internship inside a real engineering team
+Placement support across 40+ hiring partners
+A tuition-refund guarantee if you don't get placed in 90 days
+
+-- 6 of 7 --
+
+EMAIL	WEBSITE	PHONE
+support@zendev.in	www.zenlabs.org.in	+91 84383 60740
+Training | Internships
+Projects | Mentorship
+LIMITED COHORTS. HIGH-INTENSITY
+MENTORSHIP. NO FLUFF — JUST ENGINEERING.
+Ready to Turn "Hello World"
+Into a Career?
+www.zenlabs.org.in
+
+-- 7 of 7 --
+

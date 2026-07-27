@@ -3,23 +3,14 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 
-type CaseStudy = {
-  id: string;
-  name: string;
-  desc: string;
-  status: "live" | "wip";
-  logo: string;
-  logoBg?: "dark" | "muted";
-};
-
-const cases: CaseStudy[] = [
+const cases = [
   {
     id: "choosemycareer",
     name: "ChooseMyCareer.in",
     desc: "Psychometric career assessment platform helping students map interests to degree paths.",
     status: "live" as const,
     logo: "/images/case-studies/choosemycareer.png",
-    logoBg: "muted" as const,
+   
   },
   {
     id: "spacezen",
@@ -91,21 +82,13 @@ export default function CaseStudiesSection() {
                 key={c.id}
                 className="glass-panel-strong rounded-[10px] overflow-hidden border border-white/10"
               >
-                <div
-                  className={`relative h-[140px] flex items-center justify-center border-b border-white/10 ${
-                    c.logoBg === "dark"
-                      ? "bg-black"
-                      : c.logoBg === "muted"
-                        ? "bg-[#ececee]"
-                        : "bg-white/95"
-                  }`}
-                >
+                <div className="case-study-logo-panel">
                   <Image
                     src={c.logo}
                     alt={`${c.name} logo`}
-                    width={220}
-                    height={100}
-                    className="object-contain max-h-[100px] w-auto px-6"
+                    width={240}
+                    height={110}
+                    className="case-study-logo"
                   />
                 </div>
 
